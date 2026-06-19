@@ -1,0 +1,268 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #64748B;
+  line-height: 1.6;
+}
+
+/* Colors from requirement */
+:root {
+  --dark-blue: #1E3A8A;
+  --blue: #3B82F6;
+  --light-gray: #F1F5F9;
+  --text-gray: #64748B;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--blue);
+}
+
+.nav-links a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: var(--text-gray);
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--blue);
+}
+
+.btn-primary {
+  background: var(--blue);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: var(--dark-blue);
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 8%;
+  gap: 40px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  color: var(--dark-blue);
+  line-height: 1.2;
+}
+
+.hero-text h1 span {
+  color: var(--blue);
+}
+
+.hero-text p {
+  margin: 20px 0;
+  font-size: 18px;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--blue);
+  color: var(--blue);
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  margin-left: 10px;
+  transition: 0.3s;
+}
+
+.btn-outline:hover {
+  background: var(--blue);
+  color: white;
+}
+
+.hero-img img {
+  max-width: 450px;
+  width: 100%;
+}
+
+/* Features */
+.features {
+  background: var(--light-gray);
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.section-header .tag {
+  color: var(--blue);
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.section-header h2 {
+  font-size: 36px;
+  color: var(--dark-blue);
+  margin: 10px 0;
+}
+
+.feature-grid {
+  display: flex;
+  gap: 30px;
+  margin-top: 50px;
+  justify-content: center;
+}
+
+.feature-card {
+  background: white;
+  padding: 40px 25px;
+  border-radius: 10px;
+  flex: 1;
+  max-width: 300px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-card .icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  color: var(--dark-blue);
+  margin-bottom: 10px;
+}
+
+/* About */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 8%;
+  gap: 50px;
+}
+
+.about-img img {
+  max-width: 400px;
+  width: 100%;
+}
+
+.about-text h2 {
+  font-size: 36px;
+  color: var(--dark-blue);
+  margin: 10px 0;
+}
+
+/* Footer */
+.footer {
+  background: var(--dark-blue);
+  color: white;
+  padding: 60px 8% 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-col h3, .footer-col h4 {
+  margin-bottom: 15px;
+}
+
+.footer-col a {
+  display: block;
+  color: #cbd5e1;
+  text-decoration: none;
+  margin: 8px 0;
+  transition: 0.3s;
+}
+
+.footer-col a:hover {
+  color: white;
+}
+
+.socials a {
+  display: inline-block;
+  margin-right: 10px;
+  font-size: 20px;
+}
+
+.newsletter {
+  display: flex;
+  margin-top: 10px;
+}
+
+.newsletter input {
+  padding: 8px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  flex: 1;
+}
+
+.newsletter button {
+  padding: 8px 15px;
+  border: none;
+  background: var(--blue);
+  color: white;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+.copyright {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #334155;
+  color: #94a3b8;
+}
+
+/* Responsive - 768px */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .hero, .about {
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 5%;
+  }
+  
+  .hero-text h1 {
+    font-size: 32px;
+  }
+  
+  .feature-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
